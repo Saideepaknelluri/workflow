@@ -1,0 +1,33 @@
+.topbar {
+  height: 64px;
+  background: #0ea5a1;
+  color: white;
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+}
+.card {
+  background: white;
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+table th, table td {
+  border: 1px solid #e5e7eb;
+  padding: 8px;
+  text-align: left;
+}
+button {
+  padding: 6px 10px;
+  border-radius: 4px;
+  border: 1px solid #cbd5e1;
+  background: #f8fafc;
+  cursor: pointer;
+}
+button:hover {
+  background: #eef2f7;
+}
